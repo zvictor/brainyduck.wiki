@@ -1,6 +1,6 @@
 <article class="doc">
   <div class="sect1">
-    <h2 id="how-to-setup-a-faugra-secret"><a class="anchor" href="#how-to-setup-a-faugra-secret"></a>How to setup a Faugra secret</h2>
+    <h2 id="how-to-create-a-faugra-secret"><a class="anchor" href="#how-to-create-a-faugra-secret"></a>How to create a Faugra secret</h2>
     <div class="sectionbody">
       <div class="paragraph">
         <p>It only takes a few seconds to get setup. There are three steps:</p>
